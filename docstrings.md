@@ -23,4 +23,4 @@ python -c 'print(abs.__doc__)'
 
 from the command line. 
 
-There are packages that can generate complete documents from docstrings. It is also possible to put code usage examples and even tests in docstrings.
+There are packages that can generate complete documents from docstrings (http://www.sphinx-doc.org/en/stable/). It is also possible to put code usage examples and even tests in docstrings.
