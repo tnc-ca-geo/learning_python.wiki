@@ -31,6 +31,6 @@ Here is my list:
 11. classes
 12. decorators
 13. modules
-14. virtual environments (I would put this on the top of the list but it is an hassle in the arcpy context)
+14. virtual environments (I would put this on the top of the list but it is a hassle in the arcpy context)
 15. unit tests
 14. packages (for sharing work across the team)
