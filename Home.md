@@ -1,4 +1,4 @@
-# Python concepts to use for the improvement of scripts
+# Python concepts to improve scripts
 
 Hi GeoDesign team,
 
