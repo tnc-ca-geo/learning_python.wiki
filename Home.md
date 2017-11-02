@@ -18,7 +18,7 @@ Here are a few best practices for Python scripts:
 
 Here is my list:
 
-1. [[Link Text|docstrings]] (https://www.python.org/dev/peps/pep-0257/)
+1. [[Link docstrings|docstrings]] (https://www.python.org/dev/peps/pep-0257/)
 2. functions
 3. os standard library
 4. context managers
