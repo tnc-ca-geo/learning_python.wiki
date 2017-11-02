@@ -22,11 +22,15 @@ Here is my list:
 2. functions
 3. os standard library
 4. context managers
-5. scope and state (relatively easy in Python but still good to understand)
-6. variables vs. references
-7. mutable and immutable collections: list vs. tuple
-8. dictionaries
-9. list comprehension
-10. classes
-11. decorators
-12. virtual environments (I would put this on the top of the list but it is an hassle in the arcpy context)
+5. exceptions and exception handling
+6. scope and state (relatively easy in Python but still good to understand)
+7. variables vs. references
+8. mutable and immutable collections: list vs. tuple
+9. dictionaries
+10. list comprehension
+11. classes
+12. decorators
+13. modules
+14. virtual environments (I would put this on the top of the list but it is an hassle in the arcpy context)
+15. unit tests
+14. packages (for sharing work across the team)
