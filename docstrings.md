@@ -3,11 +3,21 @@
 Docstrings are the best (and should be the only way) to document your Python code. They are in fact statements (and not just comments). If you create a script file you could write:
 
 ```Python
-"""This is my awesome script generating a very useful analysis."""
+"""
+This is my awesome script generating a very useful analysis.
+"""
 import os
 
-def a_function():
-    """This function returns nothing."""
+def a_function(x):
+    """
+    This function returns nothing.
+    
+    Args:
+       x (int): an integer
+
+    Returns:
+       None
+    """
     pass
 
 print(__doc__)
