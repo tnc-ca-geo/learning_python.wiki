@@ -15,7 +15,7 @@ print(a_function.__doc__)
 
 ```
 
-What is happening here? Docstrings need to be the first statement in a file, module, class, function, or method. By calling this statement the .__doc__ property gets populated. In fact, there is no need to Google the use of a function or class in Python, you could just call 
+What is happening here? Docstrings need to be the first statement in a file, module, class, function, or method. By calling this statement the `.__doc__` property gets populated. In fact, there is no need to Google the use of a function or class in Python, you could just call 
 
 ```
 python -c 'print(abs.__doc__)'
