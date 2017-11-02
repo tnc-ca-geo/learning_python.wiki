@@ -16,3 +16,17 @@ Here are a few best practices for Python scripts:
 
 - Methods and functions should do one single thing, as a rule of thumb, make them so short that you can see them in an editor without scrolling (30-40 lines). If they are longer than 100 lines then their is definitely potential for improvement.
 
+Here is my list:
+
+1. docstrings (https://www.python.org/dev/peps/pep-0257/)
+2. functions
+3. os standard library
+4. context managers
+5. scope and state (relatively easy in Python but still good to understand)
+6. variables vs. references
+7. mutable and immutable collections: list vs. tuple
+8. dictionaries
+9. list comprehension
+10. classes
+11. decorators
+12. virtual environments (I would put this on the top of the list but it is an hassle in the arcpy context)
